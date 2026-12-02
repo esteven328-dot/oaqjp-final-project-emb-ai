@@ -1,4 +1,4 @@
-#  emotion_detection.py
+# Final project - emotion_detection.py
 
 import json
 import requests
